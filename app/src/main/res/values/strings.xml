@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tasks</string>
+    <string name="previous_day">Предыдущий день</string>
+    <string name="next_day">Следующий день</string>
+    <string name="pick_date">Выбрать дату</string>
+    <string name="current_sort">Сортировка · %1$s</string>
+    <string name="sort_ascending">По дате ↑</string>
+    <string name="sort_descending">По дате ↓</string>
+    <string name="sort_title">По алфавиту</string>
+    <string name="empty_day">На этот день задач нет</string>
+    <string name="new_task">Новая задача</string>
+    <string name="edit_task">Редактирование</string>
+    <string name="task_details">Задача</string>
+    <string name="title">Название</string>
+    <string name="description">Описание</string>
+    <string name="date_value">Дата · %1$s</string>
+    <string name="time_value">Время · %1$s</string>
+    <string name="task_schedule">%1$s · %2$s</string>
+    <string name="save">Сохранить</string>
+    <string name="back">Назад</string>
+    <string name="edit">Изменить</string>
+    <string name="delete">Удалить</string>
+    <string name="cancel">Отмена</string>
+    <string name="confirm_delete">Удалить задачу?</string>
+    <string name="missing_task">Задача не найдена</string>
+    <string name="storage_error">Не удалось сохранить изменения</string>
+</resources>
